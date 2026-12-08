@@ -303,8 +303,8 @@
   <!-- Newsletter call to action -->
   <div class="eob-cta">
     <div>
-      <h3>Six roles. One useful operator insight. Every week.</h3>
-      <p>The Brief sends six roles from the board and one practical operator insight. Keep up with opportunities without checking every day.</p>
+      <h3>Up to six roles and one operator insight each week.</h3>
+      <p>The Brief sends up to six roles from the board and one practical operator insight. Keep up with opportunities without checking every day.</p>
       <div class="eob-cta-note">Free. No spam. Unsubscribe in one click.</div>
     </div>
     <form id="eob-subscribe" action="https://assets.mailerlite.com/jsonp/2493859/forms/192281502704207669/subscribe" method="post">
@@ -453,7 +453,7 @@
     var age = Math.floor((now.getTime() - parsed) / 86400000);
     return "Last published refresh: " + day + ". "
       + (age >= 2 ? "This snapshot is older than two days. " : "")
-      + "A refresh is scheduled daily at 7am Pacific. Unavailable sources may be excluded; broad failures retain the prior snapshot. Check the Comp Explorer for snapshot coverage. Posting availability can change.";
+      + "A refresh is scheduled each morning. Unavailable sources may be excluded; broad failures retain the prior snapshot. Check the Comp Explorer for snapshot coverage. Posting availability can change.";
   }
   // Sort key: use the posting date if present. Undated roles are still live,
   // but they cannot honestly be treated as newly posted, so they sort last.
@@ -612,7 +612,7 @@
       els.results.innerHTML =
         '<div class="eob-empty">' +
           '<h3>No roles match those filters.</h3>' +
-          '<p>Try widening the comp range or clearing the search. The board retains its last successful refresh, and The Brief sends six roles plus one operator insight each week.</p>' +
+          '<p>Try widening the comp range or clearing the search. The board retains its last successful refresh, and The Brief sends up to six roles plus one operator insight each week.</p>' +
         '</div>';
       els.results.appendChild(newsletterBox);
       els.results.setAttribute("aria-busy", "false");

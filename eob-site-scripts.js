@@ -1415,6 +1415,16 @@
   function homePolish(){
     var home = document.getElementById('eob-home');
     if (!home) return;
+    var signupBlock = home.querySelector('.hero .sub-block');
+    var intro = home.querySelector('.hero .lead');
+    if (signupBlock && intro && !home.querySelector('.eob-mobile-subscribe')) {
+      if (!signupBlock.id) signupBlock.id = 'eob-home-brief-signup';
+      var jump = document.createElement('a');
+      jump.className = 'eob-mobile-subscribe';
+      jump.href = '#' + signupBlock.id;
+      jump.textContent = 'Subscribe to The Brief';
+      intro.parentElement.insertBefore(jump, intro);
+    }
     // Guarded display corrections; native page source is a separate CMS edit.
     var headline = home.querySelector('h1');
     if (headline && /they can't run the company/.test(headline.textContent))
@@ -1427,7 +1437,14 @@
         p.innerHTML = 'The Brief is free and it stays free. Alongside it there\'s a small <a href="/shop">paid library of templates and guides</a>, for anyone who\'d rather start from a finished artifact than build one from scratch.';
     });
     var st = document.createElement('style');
-    st.textContent = '@media(max-width:480px){' +
+    st.textContent = '#eob-home .eob-mobile-subscribe{display:none}@media(max-width:480px){' +
+      '#eob-home .eob-mobile-subscribe{display:inline-block;margin:0 0 12px;text-decoration:underline}' +
+      '#eob-home .masthead{display:none}' +
+      '#eob-home .hero{padding-top:22px!important}' +
+      '#eob-home .hero .wrap{padding-left:12px;padding-right:12px}' +
+      '#eob-home .hero .kicker,#eob-home .hero h1{margin-bottom:12px}' +
+      '#eob-home .hero .lead{font-size:1.05rem;line-height:1.45;margin-bottom:16px}' +
+      '#eob-home .hero-actions{padding-top:16px;gap:20px}' +
       '#eob-home .sub-form{flex-wrap:wrap}' +
       '#eob-home .sub-form .btn{flex:1 1 100%}' +
       '#eob-home .dossier .d-row{flex-wrap:wrap}' +
@@ -1445,6 +1462,10 @@
         var roles = (data && data.roles) || [];
         if (!roles.length) return;
         var n = roles.length;
+        var stamp = home.querySelector('#eob-roles-foot');
+        if (stamp && /^\d{4}-\d{2}-\d{2}$/.test(data.updated || '')) {
+          stamp.textContent = 'Latest published board: ' + data.updated;
+        }
         var firms = {};
         roles.forEach(function(r){ if (r.source) firms[r.source] = 1; });
         var nf = Object.keys(firms).length;
@@ -2059,6 +2080,21 @@
   function looksLikeFilename(s){ return !s || /\.(png|jpe?g|webp)$/i.test(s) || /^[a-z0-9]+(-[a-z0-9]+){2,}$/i.test(s); }
   function productPolish(){
     if (!document.body.classList.contains('collection-type-products')) return;
+    if (location.pathname.replace(/\/$/, '') === '/shop/p/exec-ops-os') {
+      var details = document.querySelector('.product-detail .product-meta');
+      var cart = details && details.querySelector('.product-add-to-cart');
+      var description = details && details.querySelector('.product-description.hidden-down-md');
+      if (cart && description && cart.parentElement === details && description.parentElement === details && !document.getElementById('eob-os-buy-summary')) {
+        var summary = document.createElement('p');
+        summary.id = 'eob-os-buy-summary';
+        summary.textContent = 'Includes the Notion workspace and Google Workspace templates.';
+        details.insertBefore(summary, description);
+        details.insertBefore(cart, description);
+        var controls = document.createElement('style');
+        controls.textContent = '@media(max-width:799px){#eob-os-buy-summary{display:none}}@media(min-width:800px){.product-gallery-carousel-control{top:auto!important;bottom:12px!important;transform:none!important}}';
+        document.head.appendChild(controls);
+      }
+    }
     auditStyle();
     var desc = document.querySelectorAll('.product-description');
     for (var d = 0; d < desc.length; d++){
