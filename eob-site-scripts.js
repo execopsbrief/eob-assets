@@ -2362,6 +2362,53 @@
     try { new MutationObserver(fill).observe(body, { childList: true }); } catch(e){}
   }
 
+// The page owns checkbox state, the four-item cap and all delivery logic.
+  // Run after its DOM-ready listeners, even when this script loads first.
+  function selectArticleResource(){
+    var root = byId('eob-resources'), bar = byId('eob-pick-bar');
+    if (!root || !bar || root.hasAttribute('data-eob-handoff')) return;
+    var values = new URLSearchParams(location.search).getAll('pick');
+    if (values.length !== 1 || !/^\d+$/.test(values[0])) return;
+    var boxes = root.querySelectorAll('.eob-pick input[type="checkbox"][data-form]');
+    var target;
+    for (var i = 0; i < boxes.length; i++){
+      if (boxes[i].dataset.form === values[0]) target = boxes[i];
+    }
+    if (!target || target.disabled) return;
+    root.setAttribute('data-eob-handoff', '1');
+    var count = bar.querySelector('.count');
+    if (count) count.setAttribute('role', 'status');
+    if (!target.checked){
+      target.checked = true;
+      target.dispatchEvent(new Event('change', {bubbles:true}));
+    }
+    if (!target.checked || !bar.classList.contains('on')) return;
+    var card = target.closest('.item') || target;
+    requestAnimationFrame(function(){
+      if (!target.checked || !target.isConnected) return;
+      target.focus({preventScroll:true});
+      card.scrollIntoView({block:'center',behavior:'instant'});
+    });
+  }
+
+  function briefLayout(){
+    if (!byId('eob-brief') || byId('eob-brief-responsive')) return;
+    var style = document.createElement('style');
+    style.id = 'eob-brief-responsive';
+    style.textContent =
+      '@media(max-width:820px){' +
+        '#eob-brief .hero-actions{grid-template-columns:minmax(0,1fr)}' +
+        '#eob-brief .hero-actions>*{min-width:0;overflow-wrap:anywhere}' +
+        '#eob-brief .dossier .d-row{flex-wrap:wrap;gap:.25rem .75rem}' +
+      '}' +
+      '@media(max-width:560px), (min-width:821px) and (max-width:990px){' +
+        '#eob-brief .sub-form{flex-direction:column;width:100%}' +
+        '#eob-brief .sub-form input[type=email],#eob-brief .sub-form button[type=submit]{' +
+          'width:100%;box-sizing:border-box;min-height:46px;flex:none;white-space:normal;font-size:16px}' +
+      '}';
+    document.head.appendChild(style);
+  }
+
   // ---- boot --------------------------------------------------------------
   function run(){
     var slug = currentSlug();
@@ -2382,6 +2429,8 @@
     try { productPolish(); } catch(e){}        // product lists and image alt text (2026-11-18)
     try { startHere(); } catch(e){}            // homepage reader-type doors (2026-11-18)
     try { shopGuide(); } catch(e){}            // /shop picks and comparison (2026-11-18)
+    try { briefLayout(); } catch(e){}
+    if (byId("eob-resources")) setTimeout(selectArticleResource, 0);
     try { resourceTiles(); } catch(e){}        // /resources document tiles (2026-11-18)
     try { heroArt(); } catch(e){}              // Tools and Resources hero illustration (2026-11-18)
     try { boardSampleTidy(); } catch(e){}      // homepage board sample blank locations (2026-11-18)
