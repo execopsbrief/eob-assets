@@ -1261,7 +1261,8 @@
           product_id: product ? product[1] : null,
           destination: path,
           asset: a.getAttribute('data-eob-asset') || null,
-          placement: a.closest('#eob-callout') ? 'article_callout'
+          placement: a.closest('#eob-interview-practice') ? 'interview_article_end'
+                   : a.closest('#eob-callout') ? 'article_callout'
                    : a.closest('#eob-upgrade') ? 'content_upgrade'
                    : a.closest('#eob-tool-callout') ? 'tool_callout'
                    : a.closest('footer') ? 'footer' : 'body',
@@ -2442,6 +2443,20 @@
     try { callout(slug, host); } catch(e){}
     try { toolCallout(slug, host); } catch(e){}   // separate slot: free-tool routing
     try { downloadCallout(slug, host); } catch(e){}  // content upgrade: the matching free download
+    if (slug === 'chief-of-staff-interview-questions' && !byId('eob-interview-practice')) {
+      var checklist = host.querySelector('a[href*="/resources?pick=192281514021487997"]:not(#eob-upgrade a)');
+      var paragraph = checklist && checklist.closest('p');
+      if (paragraph && !host.querySelector('a[href*="/shop/p/interview-prep-kit"]')) {
+        var line = document.createElement('p');
+        line.id = 'eob-interview-practice';
+        line.appendChild(document.createTextNode('Already have an interview date? '));
+        var kit = document.createElement('a');
+        kit.href = '/shop/p/interview-prep-kit';
+        kit.textContent = 'Practice with two worked stories and four work-sample formats in the $29 Interview Prep Kit.';
+        line.appendChild(kit);
+        paragraph.insertAdjacentElement('afterend', line);
+      }
+    }
     try { faqPolish(host); } catch(e){}
     try { keepReading(slug, host); } catch(e){}
   }
