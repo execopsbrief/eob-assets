@@ -1723,9 +1723,10 @@
         job_search: ['category','work_arrangement','location_group','search_used','result_count'],
         job_apply_click: ['job_id','category','listing_source','work_arrangement'],
         newsletter_signup_attempt: ['form_id'],
+        newsletter_signup: ['form_id'],
         product_click: ['product_id']
       };
-      if (!Object.prototype.hasOwnProperty.call(allowed, d.name)) return;
+      if (typeof d.name !== 'string' || !Object.prototype.hasOwnProperty.call(allowed, d.name)) return;
       var frame = Array.prototype.find.call(document.querySelectorAll('iframe'), function(f){
         try {
           var u = new URL(f.src);
@@ -1738,6 +1739,12 @@
       if (!frame || typeof window.gtag !== 'function') return;
       var params = {measurement_version: 'eob_funnel_v3',
         placement: /roles-widget\.html$/.test(new URL(frame.src).pathname) ? 'job_board' : 'salary_benchmarker'};
+      // Count the board's explicit MailerLite acknowledgment separately from an attempt.
+      if (params.placement === 'job_board' &&
+          (d.name === 'newsletter_signup' || d.name === 'newsletter_signup_attempt')) {
+        if (d.params.form_id !== '192281502704207669') return;
+        if (d.name === 'newsletter_signup') params.method = 'mailerlite';
+      }
       allowed[d.name].forEach(function(k){
         var v = d.params[k];
         if (typeof v === 'number' && isFinite(v) && v >= 0) params[k] = v;
