@@ -2,9 +2,9 @@
   "_note": "Executive Assistant, Executive Operations, and Chief of Staff roles for The Exec Ops Brief job board, aggregated from recruiting agencies, direct job boards, and VC portfolio feeds. The board is aggregated, not vetted, screened, hand-picked or curated; llms.txt states this and this note must agree with it. PAY FLOOR (enforced in code since 2026-07-13): every role on this board carries a compensation figure PUBLISHED BY THE SOURCE whose midpoint -- (comp_low + comp_high) / 2, or the single figure where only one is published -- is at least $100,000. A role whose published midpoint falls below $100k is excluded, and a role whose source publishes no comp figure at all is excluded (there are no 'comp not listed' rows). No comp figure is ever estimated, inferred, or invented; comp honesty outranks board size. Where a posting publishes an HOURLY rate instead of a salary, comp_period='hr' and comp_low/comp_high hold the verbatim $/hr figures (annualized at 2080h ONLY to apply the floor, never for display). Most roles also carry a short summary excerpted VERBATIM from the posting (never paraphrased); summary is null rather than invented when the source lacks readable role-specific text. A benefits list (bonus, equity, 401(k), health coverage, PTO, etc) detected only where the posting states them. Apply links point to the original source listing.",
   "updated": "2026-12-17",
   "schema_version": 1,
-  "snapshot_id": "4acb053f8f8689033e3d74dd6e5d4f5a06be544a3b36d8dc46346454196b61a0",
-  "quality_quarantined_count": 284,
-  "count": 244,
+  "snapshot_id": "4f94da3f274c407e15434430e2bbba821d241681fe3eb57b3f3a13ae9cb58ca2",
+  "quality_quarantined_count": 273,
+  "count": 240,
   "roles": [
     {
       "id": "bloom-1535",
@@ -1543,371 +1543,6 @@
       "source_type": "Recruiter"
     },
     {
-      "id": "cgc-182368",
-      "title": "Executive Assistant to Senior Music Executive",
-      "org_type": "",
-      "category": "Executive Assistant",
-      "seniority": "Executive Assistant",
-      "comp_low": 150000,
-      "comp_high": 200000,
-      "location": "New York, NY (On-site, Monday–Friday) with a 24/7 mentality and flexible on evenings/weekends",
-      "remote": "",
-      "apply_url": "https://www.careergroupcompanies.com/job-posting/182368",
-      "source": "Career Group",
-      "source_org_label": "",
-      "source_reported_date": "2026-11-23",
-      "canonical_job_id": "url:https://www.careergroupcompanies.com/job-posting/182368",
-      "date_posted": "2026-11-23",
-      "posted_date_kind": "source_reported_index",
-      "pay": {
-        "low": 150000,
-        "high": 200000,
-        "currency": "USD",
-        "period": "year",
-        "basis": "unknown",
-        "bound": "range",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 150000,
-            "high": 200000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "unknown",
-            "bound": "range",
-            "phase": "current",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "Compensation commensurate with experience: $150,000–$200,000 base range + discretionary bonus + great benefits",
-      "benefits": [],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": false,
-        "scope_track": "Executive Assistant",
-        "scope_reason": "executive-support duties establish the role track",
-        "employer_status": "withheld"
-      },
-      "summary": "Manage a demanding calendar, complex scheduling, communications, and domestic/international travel.",
-      "metro": "Other",
-      "source_type": "Recruiter"
-    },
-    {
-      "id": "cgc-185935",
-      "title": "Executive Assistant",
-      "org_type": "",
-      "category": "Executive Assistant",
-      "seniority": "Executive Assistant",
-      "comp_low": 100000,
-      "comp_high": 120000,
-      "location": "",
-      "remote": "Onsite",
-      "apply_url": "https://www.careergroupcompanies.com/job-posting/185935",
-      "source": "Career Group",
-      "source_org_label": "",
-      "source_reported_date": "2026-11-09",
-      "canonical_job_id": "url:https://www.careergroupcompanies.com/job-posting/185935",
-      "date_posted": "2026-11-09",
-      "posted_date_kind": "source_reported_index",
-      "work_mode_note": "Onsite 5 days per week.",
-      "pay": {
-        "low": 100000,
-        "high": 120000,
-        "currency": "USD",
-        "period": "year",
-        "basis": "base",
-        "bound": "range",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 100000,
-            "high": 120000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "base",
-            "bound": "range",
-            "phase": "current",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "Compensation & Logistics •\tBase Salary: $100,000 to $120,000, commensurate with experience.",
-      "benefits": [
-        "Bonus",
-        "Overtime pay",
-        "401(k)"
-      ],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": true,
-        "scope_track": "Executive Assistant",
-        "scope_reason": "executive-support duties establish the role track",
-        "employer_status": "withheld"
-      },
-      "summary": "Arrange domestic and international travel, including commercial and private transportation, accommodations, and detailed itineraries, while troubleshooting last-minute changes in real time.",
-      "source_type": "Recruiter"
-    },
-    {
-      "id": "cgc-188511",
-      "title": "Executive Assistant to CIO",
-      "org_type": "",
-      "category": "Executive Assistant",
-      "seniority": "Executive Assistant",
-      "comp_low": 150000,
-      "comp_high": 150000,
-      "location": "",
-      "remote": "Onsite",
-      "apply_url": "https://www.careergroupcompanies.com/job-posting/188511",
-      "source": "Career Group",
-      "source_org_label": "",
-      "source_reported_date": "2026-11-05",
-      "canonical_job_id": "url:https://www.careergroupcompanies.com/job-posting/188511",
-      "date_posted": "2026-11-05",
-      "posted_date_kind": "source_reported_index",
-      "work_mode_note": "Onsite 5 days per week.",
-      "pay": {
-        "low": 150000,
-        "high": 150000,
-        "currency": "USD",
-        "period": "year",
-        "basis": "base",
-        "bound": "exact",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 150000,
-            "high": 150000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "base",
-            "bound": "exact",
-            "phase": "current",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "Base salary range starts at $150k with flexibility upwards Dependent on Experience + bonus + benefits",
-      "benefits": [
-        "Bonus"
-      ],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": true,
-        "scope_track": "Executive Assistant",
-        "scope_reason": "executive-support duties establish the role track",
-        "employer_status": "withheld"
-      },
-      "summary": "Manage a complex, frequently changing calendar across multiple time zones, understanding the context behind meetings, not just the logistics Prioritize and make judgment calls on scheduling requests across internal meetings, investor calls, board commitments, and personal appointments Adjust the",
-      "source_type": "Recruiter"
-    },
-    {
-      "id": "cgc-188115",
-      "title": "Executive Assistant to Co-Founder",
-      "org_type": "",
-      "category": "Executive Assistant",
-      "seniority": "Executive Assistant",
-      "comp_low": 125000,
-      "comp_high": 155000,
-      "location": "",
-      "remote": "Hybrid",
-      "apply_url": "https://www.careergroupcompanies.com/job-posting/188115",
-      "source": "Career Group",
-      "source_org_label": "",
-      "source_reported_date": "2026-10-26",
-      "canonical_job_id": "url:https://www.careergroupcompanies.com/job-posting/188115",
-      "date_posted": "2026-10-26",
-      "posted_date_kind": "source_reported_index",
-      "work_mode_note": "Hybrid schedule with 4 onsite days per week.",
-      "pay": {
-        "low": 125000,
-        "high": 155000,
-        "currency": "USD",
-        "period": "year",
-        "basis": "unknown",
-        "bound": "range",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 125000,
-            "high": 155000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "unknown",
-            "bound": "range",
-            "phase": "current",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "Compensation commensurate with experience: $125,000 - $155,000 + Equity + Performance Bonus + excellent benefits, 401k and 20 days PTO",
-      "benefits": [
-        "Bonus",
-        "401(k)",
-        "Paid time off"
-      ],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": false,
-        "scope_track": "Executive Assistant",
-        "scope_reason": "executive-support duties establish the role track",
-        "employer_status": "withheld"
-      },
-      "summary": ", you will serve as a trusted partner primarily to the Co-Founder/President and CFO helping them optimize their time, manage complex logistics, and drive impactful corporate strategy projects forward.",
-      "source_type": "Recruiter"
-    },
-    {
-      "id": "cgc-186971",
-      "title": "Executive Assistant",
-      "org_type": "",
-      "category": "Executive Assistant",
-      "seniority": "Executive Assistant",
-      "comp_low": 135000,
-      "comp_high": 155000,
-      "location": "Menlo Park, CA (Onsite, 5 days/week)",
-      "remote": "Onsite",
-      "apply_url": "https://www.careergroupcompanies.com/job-posting/186971",
-      "source": "Career Group",
-      "source_org_label": "",
-      "source_reported_date": "2026-10-05",
-      "canonical_job_id": "url:https://www.careergroupcompanies.com/job-posting/186971",
-      "date_posted": "2026-10-05",
-      "posted_date_kind": "source_reported_index",
-      "work_mode_note": "Onsite 5 days per week.",
-      "pay": {
-        "low": 135000,
-        "high": 155000,
-        "currency": "USD",
-        "period": "year",
-        "basis": "unknown",
-        "bound": "range",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 135000,
-            "high": 155000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "unknown",
-            "bound": "range",
-            "phase": "current",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "Compensation: $135,000–$155,000 + Generous Bonus",
-      "benefits": [],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": false,
-        "employer_status": "withheld",
-        "scope_track": "Executive Assistant",
-        "scope_reason": "executive-support duties establish the role track"
-      },
-      "summary": "Provide comprehensive executive support to approximately 3–5 senior leader Manage complex calendars, scheduling, meeting coordination, and competing priorities Coordinate domestic and international travel, including itineraries and last-minute changes Monitor travel logistics and proactively address",
-      "metro": "SF Bay Area",
-      "source_type": "Recruiter"
-    },
-    {
-      "id": "cgc-187167",
-      "title": "Executive Assistant - Hybrid Schedule",
-      "org_type": "",
-      "category": "Executive Assistant",
-      "seniority": "Executive Assistant",
-      "comp_low": 110000,
-      "comp_high": 130000,
-      "location": "Palo Alto, CA Hybrid (onsite Monday, Tuesday & Thursday)",
-      "remote": "Hybrid",
-      "apply_url": "https://www.careergroupcompanies.com/job-posting/187167",
-      "source": "Career Group",
-      "source_org_label": "",
-      "source_reported_date": "2026-10-05",
-      "canonical_job_id": "url:https://www.careergroupcompanies.com/job-posting/187167",
-      "date_posted": "2026-10-05",
-      "posted_date_kind": "source_reported_index",
-      "pay": {
-        "low": 110000,
-        "high": 130000,
-        "currency": "USD",
-        "period": "year",
-        "basis": "unknown",
-        "bound": "range",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 110000,
-            "high": 130000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "unknown",
-            "bound": "range",
-            "phase": "current",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "Compensation: 110k - 130k Base + Bonus + Outstanding Benefits",
-      "benefits": [],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": false,
-        "employer_status": "withheld",
-        "scope_track": "Executive Assistant",
-        "scope_reason": "executive-support duties establish the role track"
-      },
-      "summary": "Manage complex executive calendars, resolve conflicts, and independently prioritize competing demands.",
-      "metro": "SF Bay Area",
-      "source_type": "Recruiter"
-    },
-    {
       "id": "burke-Q1eGQ5aXlm",
       "title": "Chief of Staff/Executive Assistant to CEO/Co-Founder - AI Startup - Mountain View (Onsite)",
       "org_type": "",
@@ -1966,6 +1601,67 @@
         "scope_reason": "chief-of-staff title and role duties agree"
       },
       "summary": "Own an exceptionally complex calendar, ensuring the CEO's time aligns with the company's highest priorities.",
+      "metro": "SF Bay Area",
+      "source_type": "Recruiter"
+    },
+    {
+      "id": "burke-JzNXY3bmtj",
+      "title": "Executive Assistant - Investment Firm - San Francisco (Hybrid)",
+      "org_type": "",
+      "category": "Executive Assistant",
+      "seniority": "Executive Assistant",
+      "comp_low": 150000,
+      "comp_high": 160000,
+      "location": "San Francisco, CA (Hybrid - 2 to 3 days onsite)",
+      "remote": "Hybrid",
+      "apply_url": "https://app.loxo.co/job/MTcwNS16amxrY3IyMnJzNXY3bmtj",
+      "source": "Burke & Co",
+      "source_org_label": "Investment Firm",
+      "source_reported_date": "2026-12-17",
+      "canonical_job_id": "url:https://app.loxo.co/job/MTcwNS16amxrY3IyMnJzNXY3bmtj",
+      "date_posted": "2026-12-17",
+      "posted_date_kind": "source_reported_index",
+      "pay": {
+        "low": 150000,
+        "high": 160000,
+        "currency": "USD",
+        "period": "year",
+        "basis": "base",
+        "bound": "range",
+        "phase": "current",
+        "geography": "",
+        "bands": [
+          {
+            "low": 150000,
+            "high": 160000,
+            "currency": "USD",
+            "period": "year",
+            "basis": "base",
+            "bound": "range",
+            "phase": "current",
+            "geography": ""
+          }
+        ],
+        "selection_status": "selected"
+      },
+      "comp_note": "COMPENSATION: $150,000/yr - $160,000/yr base salary + bonus + benefits (e",
+      "benefits": [
+        "Bonus"
+      ],
+      "quality": {
+        "schema_version": 1,
+        "parser_version": "job-quality-16",
+        "identity_status": "verified",
+        "link_status": "active",
+        "scope_status": "verified",
+        "issues": [],
+        "observed_at": "2026-12-17",
+        "statistics_eligible": true,
+        "employer_status": "withheld",
+        "scope_track": "Executive Assistant",
+        "scope_reason": "executive-support duties establish the role track"
+      },
+      "summary": "Manage complex, ever-changing calendars and coordinate internal and external meetings.",
       "metro": "SF Bay Area",
       "source_type": "Recruiter"
     },
@@ -2029,68 +1725,6 @@
       },
       "summary": "Provide high-level administrative support to multiple senior executives, managing a complex and ever-changing calendar.",
       "metro": "SF Bay Area",
-      "source_type": "Recruiter"
-    },
-    {
-      "id": "burke-Fucm56cXZh",
-      "title": "Executive Assistant to CEO & Founder - Fintech Company - New York City (Onsite)",
-      "org_type": "",
-      "category": "Executive Assistant",
-      "seniority": "Executive Assistant",
-      "comp_low": 200000,
-      "comp_high": 250000,
-      "location": "New York City (Onsite + some WFH flexibility when the CEO travels)",
-      "remote": "",
-      "apply_url": "https://app.loxo.co/job/MTcwNS01OXNxb2ozM3Fucm56cXZh",
-      "source": "Burke & Co",
-      "source_org_label": "Fintech Company",
-      "source_reported_date": "2026-12-16",
-      "canonical_job_id": "url:https://app.loxo.co/job/MTcwNS01OXNxb2ozM3Fucm56cXZh",
-      "date_posted": "2026-12-16",
-      "posted_date_kind": "source_reported_index",
-      "pay": {
-        "low": 200000,
-        "high": 250000,
-        "currency": "USD",
-        "period": "year",
-        "basis": "base",
-        "bound": "range",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 200000,
-            "high": 250000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "base",
-            "bound": "range",
-            "phase": "current",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "COMPENSATION: $200k- 250k+ base salary + bonus + equity + benefits (exact compensation will vary based on skills, experience, and expertise)",
-      "benefits": [
-        "Bonus",
-        "Equity"
-      ],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": true,
-        "employer_status": "withheld",
-        "scope_track": "Executive Assistant",
-        "scope_reason": "executive-support duties establish the role track"
-      },
-      "summary": "Own and strategically manage a complex, ever-changing executive calendar, balancing internal priorities, board commitments, investor meetings, and external partnerships.",
-      "metro": "NYC",
       "source_type": "Recruiter"
     },
     {
@@ -2290,9 +1924,9 @@
       "apply_url": "https://app.loxo.co/job/MTcwNS05dGFra2RjZm5iN3FsM2Yw",
       "source": "Burke & Co",
       "source_org_label": "AI Startup",
-      "source_reported_date": "2026-12-14",
+      "source_reported_date": "2026-12-13",
       "canonical_job_id": "url:https://app.loxo.co/job/MTcwNS05dGFra2RjZm5iN3FsM2Yw",
-      "date_posted": "2026-12-14",
+      "date_posted": "2026-12-13",
       "posted_date_kind": "source_reported_index",
       "pay": {
         "low": 150000,
@@ -2476,9 +2110,9 @@
       "apply_url": "https://app.loxo.co/job/MTcwNS1yYm5xcmFqY3NyZjhoaHZq",
       "source": "Burke & Co",
       "source_org_label": "Blockchain Startup",
-      "source_reported_date": "2026-12-14",
+      "source_reported_date": "2026-12-13",
       "canonical_job_id": "url:https://app.loxo.co/job/MTcwNS1yYm5xcmFqY3NyZjhoaHZq",
-      "date_posted": "2026-12-14",
+      "date_posted": "2026-12-13",
       "posted_date_kind": "source_reported_index",
       "pay": {
         "low": 110000,
@@ -7361,7 +6995,7 @@
       "source_type": "Network"
     },
     {
-      "id": "beacon-226532",
+      "id": "beacon-227417",
       "title": "Executive Assistant",
       "org_type": "",
       "category": "Executive Assistant",
@@ -7421,7 +7055,7 @@
       "source_type": "Recruiter"
     },
     {
-      "id": "beacon-226994",
+      "id": "beacon-227822",
       "title": "Executive Assistant to CEO",
       "org_type": "",
       "category": "Executive Assistant",
@@ -7478,76 +7112,6 @@
       },
       "summary": "Provide high-volume calendar management of internal and external meetings",
       "metro": "NYC",
-      "source_type": "Recruiter"
-    },
-    {
-      "id": "beacon-227287",
-      "title": "Executive Assistant to CEO, DC",
-      "org_type": "",
-      "category": "Executive Assistant",
-      "seniority": "Executive Assistant",
-      "comp_low": 50.0,
-      "comp_high": 60.0,
-      "location": "Washington, District of Columbia",
-      "remote": "",
-      "apply_url": "https://bhsg.com/jobs/job/a1483153dc-temp_1796053972-executive-assistant-to-ceo-50-60-hr-dc-washington-district-of-columbia/",
-      "source": "Beacon Hill",
-      "source_org_label": "Beacon Hill Staffing Group",
-      "source_reported_date": "2026-11-30",
-      "canonical_job_id": "beacon:a1483153dc-temp",
-      "date_posted": "2026-11-30",
-      "posted_date_kind": "source_reported_index",
-      "pay": {
-        "low": 50.0,
-        "high": 60.0,
-        "currency": "USD",
-        "period": "hour",
-        "basis": "base",
-        "bound": "range",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 50.0,
-            "high": 60.0,
-            "currency": "USD",
-            "period": "hour",
-            "basis": "base",
-            "bound": "range",
-            "phase": "current",
-            "geography": ""
-          },
-          {
-            "low": 110000,
-            "high": 125000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "base",
-            "bound": "range",
-            "phase": "future_conversion",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "$50-$60/hr",
-      "comp_period": "hr",
-      "benefits": [],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": false,
-        "employer_status": "withheld",
-        "scope_track": "Executive Assistant",
-        "scope_reason": "executive-support duties establish the role track"
-      },
-      "summary": "Provide high-level executive and operational support to the President & CEO, managing complex priorities, scheduling, communications, and confidential matters",
-      "metro": "Other",
       "source_type": "Recruiter"
     },
     {
@@ -8033,70 +7597,6 @@
       "source_type": "VC portfolio"
     },
     {
-      "id": "consider-a16z-ats-mn7awm0401ry3qwfzf9h",
-      "title": "Chief of Staff, Technology",
-      "org_type": "Ambience Healthcare",
-      "category": "Chief of Staff",
-      "seniority": "Chief of Staff",
-      "comp_low": 182000,
-      "comp_high": 228000,
-      "location": "San Francisco",
-      "remote": "Hybrid",
-      "apply_url": "https://jobs.ashbyhq.com/ambiencehealthcare/67f75c93-a356-4b08-b03c-e08a41001d9e/application",
-      "source": "a16z Portfolio",
-      "source_org_label": "Ambience Healthcare",
-      "source_reported_date": "2026-12-10",
-      "canonical_job_id": "ashby:ambiencehealthcare:67f75c93-a356-4b08-b03c-e08a41001d9e",
-      "date_posted": "2026-12-10",
-      "posted_date_kind": "api_last_published",
-      "last_published_at": "2026-12-10T22:46:50.606+00:00",
-      "pay": {
-        "low": 182000,
-        "high": 228000,
-        "currency": "USD",
-        "period": "year",
-        "basis": "base",
-        "bound": "range",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 182000,
-            "high": 228000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "base",
-            "bound": "range",
-            "phase": "current",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "The base salary ranges below vary by location tier: - Tier 1 (SF Bay Area, NY, LA, Seattle): approximately $182,000 - $228,000 per year",
-      "benefits": [
-        "Equity",
-        "Health coverage",
-        "401(k)"
-      ],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": true,
-        "structured_work_mode": "Hybrid",
-        "scope_track": "Chief of Staff",
-        "scope_reason": "chief-of-staff title and role duties agree"
-      },
-      "summary": "Lead high-priority initiatives. Partner with the SVP of Technology to identify and lead work that spans teams or needs a dedicated owner.",
-      "metro": "SF Bay Area",
-      "source_type": "VC portfolio"
-    },
-    {
       "id": "consider-a16z-ats-mn7cx0fqh5tkhetpmn8d",
       "title": "Federal Chief of Staff",
       "org_type": "Cape",
@@ -8159,6 +7659,70 @@
       },
       "summary": "The Federal Chief of Staff will help the team scale to meet this moment by leading high-priority special projects and strategic initiatives, running the federal battle rhythm, and turning leadership decisions into executed plans.",
       "metro": "Other",
+      "source_type": "VC portfolio"
+    },
+    {
+      "id": "consider-a16z-ats-mn7awm0401ry3qwfzf9h",
+      "title": "Chief of Staff, Technology",
+      "org_type": "Ambience Healthcare",
+      "category": "Chief of Staff",
+      "seniority": "Chief of Staff",
+      "comp_low": 182000,
+      "comp_high": 228000,
+      "location": "San Francisco",
+      "remote": "Hybrid",
+      "apply_url": "https://jobs.ashbyhq.com/ambiencehealthcare/67f75c93-a356-4b08-b03c-e08a41001d9e/application",
+      "source": "a16z Portfolio",
+      "source_org_label": "Ambience Healthcare",
+      "source_reported_date": "2026-12-10",
+      "canonical_job_id": "ashby:ambiencehealthcare:67f75c93-a356-4b08-b03c-e08a41001d9e",
+      "date_posted": "2026-12-10",
+      "posted_date_kind": "api_last_published",
+      "last_published_at": "2026-12-10T22:46:50.606+00:00",
+      "pay": {
+        "low": 182000,
+        "high": 228000,
+        "currency": "USD",
+        "period": "year",
+        "basis": "base",
+        "bound": "range",
+        "phase": "current",
+        "geography": "",
+        "bands": [
+          {
+            "low": 182000,
+            "high": 228000,
+            "currency": "USD",
+            "period": "year",
+            "basis": "base",
+            "bound": "range",
+            "phase": "current",
+            "geography": ""
+          }
+        ],
+        "selection_status": "selected"
+      },
+      "comp_note": "The base salary ranges below vary by location tier: - Tier 1 (SF Bay Area, NY, LA, Seattle): approximately $182,000 - $228,000 per year",
+      "benefits": [
+        "Equity",
+        "Health coverage",
+        "401(k)"
+      ],
+      "quality": {
+        "schema_version": 1,
+        "parser_version": "job-quality-16",
+        "identity_status": "verified",
+        "link_status": "active",
+        "scope_status": "verified",
+        "issues": [],
+        "observed_at": "2026-12-17",
+        "statistics_eligible": true,
+        "structured_work_mode": "Hybrid",
+        "scope_track": "Chief of Staff",
+        "scope_reason": "chief-of-staff title and role duties agree"
+      },
+      "summary": "Lead high-priority initiatives. Partner with the SVP of Technology to identify and lead work that spans teams or needs a dedicated owner.",
+      "metro": "SF Bay Area",
       "source_type": "VC portfolio"
     },
     {
@@ -8284,26 +7848,90 @@
       "source_type": "VC portfolio"
     },
     {
-      "id": "consider-a16z-ats-mn796d1q0gvp34tb7b6p",
-      "title": "Chief of Staff, Office of the President",
-      "org_type": "Replit",
-      "category": "Chief of Staff",
-      "seniority": "Chief of Staff",
-      "comp_low": 200000,
-      "comp_high": 300000,
-      "location": "Foster City, CA",
+      "id": "consider-a16z-ats-mn74mj0n4j8x0jwkak63",
+      "title": "Executive Assistant",
+      "org_type": "SentiLink",
+      "category": "Executive Assistant",
+      "seniority": "Executive Assistant",
+      "comp_low": 90000,
+      "comp_high": 140000,
+      "location": "Austin, TX",
       "remote": "Hybrid",
-      "apply_url": "https://jobs.ashbyhq.com/replit/a8aa0921-38e1-4015-bb95-a08b090e218e/application",
+      "apply_url": "https://jobs.ashbyhq.com/sentilink/b4110cf5-53c4-4468-b18f-4c0b70b65d34/application",
       "source": "a16z Portfolio",
-      "source_org_label": "Replit",
-      "source_reported_date": "2026-10-27",
-      "canonical_job_id": "ashby:replit:a8aa0921-38e1-4015-bb95-a08b090e218e",
-      "date_posted": "2026-10-27",
+      "source_org_label": "SentiLink",
+      "source_reported_date": "2026-12-10",
+      "canonical_job_id": "ashby:sentilink:b4110cf5-53c4-4468-b18f-4c0b70b65d34",
+      "date_posted": "2026-12-10",
       "posted_date_kind": "api_last_published",
-      "last_published_at": "2026-10-27T18:45:21.036+00:00",
+      "last_published_at": "2026-12-10T21:04:46.798+00:00",
       "pay": {
-        "low": 200000,
-        "high": 300000,
+        "low": 90000,
+        "high": 140000,
+        "currency": "USD",
+        "period": "year",
+        "basis": "unknown",
+        "bound": "range",
+        "phase": "current",
+        "geography": "",
+        "bands": [
+          {
+            "low": 90000,
+            "high": 140000,
+            "currency": "USD",
+            "period": "year",
+            "basis": "unknown",
+            "bound": "range",
+            "phase": "current",
+            "geography": ""
+          }
+        ],
+        "selection_status": "selected"
+      },
+      "comp_note": "COMPENSATION: $90,000-$140,000/year + equity + benefits",
+      "benefits": [
+        "Health coverage",
+        "401(k)",
+        "Paid time off"
+      ],
+      "quality": {
+        "schema_version": 1,
+        "parser_version": "job-quality-16",
+        "identity_status": "verified",
+        "link_status": "active",
+        "scope_status": "verified",
+        "issues": [],
+        "observed_at": "2026-12-17",
+        "statistics_eligible": false,
+        "structured_work_mode": "Hybrid",
+        "scope_track": "Executive Assistant",
+        "scope_reason": "executive-support duties establish the role track"
+      },
+      "summary": "Manage complex, fast-changing calendars for two executives across time zones, moving meetings as priorities shift",
+      "metro": "Other",
+      "source_type": "VC portfolio"
+    },
+    {
+      "id": "consider-a16z-ats-mn7at9rzd8y5qax6qy6w",
+      "title": "Executive Assistant",
+      "org_type": "XDOF",
+      "category": "Executive Assistant",
+      "seniority": "Executive Assistant",
+      "comp_low": 120000,
+      "comp_high": 180000,
+      "location": "San Mateo On-site",
+      "remote": "Onsite",
+      "apply_url": "https://jobs.ashbyhq.com/XDOF/d565027e-297d-46c4-9bec-61e9c00dbdb6/application",
+      "source": "a16z Portfolio",
+      "source_org_label": "XDOF",
+      "source_reported_date": "2026-09-08",
+      "canonical_job_id": "ashby:xdof:d565027e-297d-46c4-9bec-61e9c00dbdb6",
+      "date_posted": "2026-09-08",
+      "posted_date_kind": "api_last_published",
+      "last_published_at": "2026-09-08T07:53:19.936+00:00",
+      "pay": {
+        "low": 120000,
+        "high": 180000,
         "currency": "USD",
         "period": "year",
         "basis": "base",
@@ -8312,8 +7940,8 @@
         "geography": "",
         "bands": [
           {
-            "low": 200000,
-            "high": 300000,
+            "low": 120000,
+            "high": 180000,
             "currency": "USD",
             "period": "year",
             "basis": "base",
@@ -8324,10 +7952,8 @@
         ],
         "selection_status": "selected"
       },
-      "comp_note": "Salary {\"compensationType\": \"Salary\", \"interval\": \"1 YEAR\", \"currencyCode\": \"USD\", \"minValue\": 200000, \"maxValue\": 300000}",
-      "benefits": [
-        "401(k)"
-      ],
+      "comp_note": "Salary {\"compensationType\": \"Salary\", \"interval\": \"1 YEAR\", \"currencyCode\": \"USD\", \"minValue\": 120000, \"maxValue\": 180000}",
+      "benefits": [],
       "quality": {
         "schema_version": 1,
         "parser_version": "job-quality-16",
@@ -8337,12 +7963,12 @@
         "issues": [],
         "observed_at": "2026-12-17",
         "statistics_eligible": true,
-        "structured_work_mode": "Hybrid",
-        "scope_track": "Chief of Staff",
-        "scope_reason": "chief-of-staff title and role duties agree"
+        "structured_work_mode": "Onsite",
+        "scope_track": "Executive Assistant",
+        "scope_reason": "executive-support duties establish the role track"
       },
-      "summary": "Your mandate is to own the most complex cross-functional challenges, unblock technical and operational bottlenecks, and ensure that the core product, engineering, and organizational engines operate with speed, coherence, and precision.",
-      "metro": "SF Bay Area",
+      "summary": "Manage executive priorities (of the CEO, and occasionally the CTO and COO), calendars, emails, slack, and information flow, using judgment to keep attention on the highest-leverage work",
+      "metro": "Other",
       "source_type": "VC portfolio"
     },
     {
@@ -8474,130 +8100,6 @@
       },
       "summary": "This is a fast-paced, high-impact role where you’ll manage complex calendars, coordinate travel, plan events, act as a liaison for internal teams, and provide personal assistance as needed.",
       "metro": "SF Bay Area",
-      "source_type": "VC portfolio"
-    },
-    {
-      "id": "consider-a16z-ats-mn7at9rzd8y5qax6qy6w",
-      "title": "Executive Assistant",
-      "org_type": "XDOF",
-      "category": "Executive Assistant",
-      "seniority": "Executive Assistant",
-      "comp_low": 120000,
-      "comp_high": 180000,
-      "location": "San Mateo On-site",
-      "remote": "Onsite",
-      "apply_url": "https://jobs.ashbyhq.com/XDOF/d565027e-297d-46c4-9bec-61e9c00dbdb6/application",
-      "source": "a16z Portfolio",
-      "source_org_label": "XDOF",
-      "source_reported_date": "2026-09-08",
-      "canonical_job_id": "ashby:xdof:d565027e-297d-46c4-9bec-61e9c00dbdb6",
-      "date_posted": "2026-09-08",
-      "posted_date_kind": "api_last_published",
-      "last_published_at": "2026-09-08T07:53:19.936+00:00",
-      "pay": {
-        "low": 120000,
-        "high": 180000,
-        "currency": "USD",
-        "period": "year",
-        "basis": "base",
-        "bound": "range",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 120000,
-            "high": 180000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "base",
-            "bound": "range",
-            "phase": "current",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "Salary {\"compensationType\": \"Salary\", \"interval\": \"1 YEAR\", \"currencyCode\": \"USD\", \"minValue\": 120000, \"maxValue\": 180000}",
-      "benefits": [],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": true,
-        "structured_work_mode": "Onsite",
-        "scope_track": "Executive Assistant",
-        "scope_reason": "executive-support duties establish the role track"
-      },
-      "summary": "Manage executive priorities (of the CEO, and occasionally the CTO and COO), calendars, emails, slack, and information flow, using judgment to keep attention on the highest-leverage work",
-      "metro": "Other",
-      "source_type": "VC portfolio"
-    },
-    {
-      "id": "consider-a16z-ats-mn74mj0n4j8x0jwkak63",
-      "title": "Executive Assistant",
-      "org_type": "SentiLink",
-      "category": "Executive Assistant",
-      "seniority": "Executive Assistant",
-      "comp_low": 90000,
-      "comp_high": 140000,
-      "location": "Austin, TX",
-      "remote": "Hybrid",
-      "apply_url": "https://jobs.ashbyhq.com/sentilink/b4110cf5-53c4-4468-b18f-4c0b70b65d34/application",
-      "source": "a16z Portfolio",
-      "source_org_label": "SentiLink",
-      "source_reported_date": "2026-12-10",
-      "canonical_job_id": "ashby:sentilink:b4110cf5-53c4-4468-b18f-4c0b70b65d34",
-      "date_posted": "2026-12-10",
-      "posted_date_kind": "api_last_published",
-      "last_published_at": "2026-12-10T21:04:46.798+00:00",
-      "pay": {
-        "low": 90000,
-        "high": 140000,
-        "currency": "USD",
-        "period": "year",
-        "basis": "unknown",
-        "bound": "range",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 90000,
-            "high": 140000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "unknown",
-            "bound": "range",
-            "phase": "current",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "COMPENSATION: $90,000-$140,000/year + equity + benefits",
-      "benefits": [
-        "Health coverage",
-        "401(k)",
-        "Paid time off"
-      ],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": false,
-        "structured_work_mode": "Hybrid",
-        "scope_track": "Executive Assistant",
-        "scope_reason": "executive-support duties establish the role track"
-      },
-      "summary": "Manage complex, fast-changing calendars for two executives across time zones, moving meetings as priorities shift",
-      "metro": "Other",
       "source_type": "VC portfolio"
     },
     {
@@ -9055,6 +8557,67 @@
         "scope_reason": "executive-support duties establish the role track"
       },
       "summary": "Serve as a strategic partner to the VPs and their leadership teams, with a focus on team cohesion, operations, and planning",
+      "metro": "SF Bay Area",
+      "source_type": "VC portfolio"
+    },
+    {
+      "id": "consider-a16z-ats-mn75tbcd0xxgbn7e4w06",
+      "title": "Senior Executive Assistant",
+      "org_type": "Freenome",
+      "category": "Executive Assistant",
+      "seniority": "Senior Executive Assistant",
+      "comp_low": 134425,
+      "comp_high": 170100,
+      "location": "Brisbane, California",
+      "remote": "Hybrid",
+      "apply_url": "https://job-boards.greenhouse.io/freenome/jobs/8989276002",
+      "source": "a16z Portfolio",
+      "source_org_label": "Freenome",
+      "source_reported_date": "2026-12-17",
+      "canonical_job_id": "greenhouse:freenome:8989276002",
+      "date_posted": "2026-12-17",
+      "posted_date_kind": "api_first_published",
+      "original_posted_at": "2026-12-17T15:31:30-05:00",
+      "source_updated_at": "2026-12-17T15:32:26-05:00",
+      "work_mode_note": "Hybrid schedule with 3-4 onsite days per week.",
+      "pay": {
+        "low": 134425,
+        "high": 170100,
+        "currency": "USD",
+        "period": "year",
+        "basis": "base",
+        "bound": "range",
+        "phase": "current",
+        "geography": "",
+        "bands": [
+          {
+            "low": 134425,
+            "high": 170100,
+            "currency": "USD",
+            "period": "year",
+            "basis": "base",
+            "bound": "range",
+            "phase": "current",
+            "geography": ""
+          }
+        ],
+        "selection_status": "selected"
+      },
+      "comp_note": "Benefits and additional information: The US target range of our base salary rate for new hires is $134,425.00-$170,100.00 .",
+      "benefits": [],
+      "quality": {
+        "schema_version": 1,
+        "parser_version": "job-quality-16",
+        "identity_status": "verified",
+        "link_status": "active",
+        "scope_status": "verified",
+        "issues": [],
+        "observed_at": "2026-12-17",
+        "statistics_eligible": true,
+        "scope_track": "Executive Assistant",
+        "scope_reason": "executive-support duties establish the role track"
+      },
+      "summary": "Own and prioritize the calendars of the CEO, CFO, and other C-suite executives.",
       "metro": "SF Bay Area",
       "source_type": "VC portfolio"
     },
@@ -9833,6 +9396,68 @@
       "source_type": "VC portfolio"
     },
     {
+      "id": "consider-a16z-ats-mn753ybrr0d80khyf1f4",
+      "title": "Operations Lead, ArsenalOS",
+      "org_type": "Anduril Industries",
+      "category": "Director / VP of Operations",
+      "seniority": "Operations Leadership",
+      "comp_low": 180000,
+      "comp_high": 230000,
+      "location": "Costa Mesa, California, United States",
+      "remote": "",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5329160007?gh_jid=5329160007",
+      "source": "a16z Portfolio",
+      "source_org_label": "Anduril",
+      "source_reported_date": "2026-12-17",
+      "canonical_job_id": "greenhouse:andurilindustries:5329160007",
+      "date_posted": "2026-12-17",
+      "posted_date_kind": "api_first_published",
+      "original_posted_at": "2026-12-17T12:43:43-05:00",
+      "source_updated_at": "2026-12-17T17:12:18-05:00",
+      "pay": {
+        "low": 180000,
+        "high": 230000,
+        "currency": "USD",
+        "period": "year",
+        "basis": "base",
+        "bound": "range",
+        "phase": "current",
+        "geography": "",
+        "bands": [
+          {
+            "low": 180000,
+            "high": 230000,
+            "currency": "USD",
+            "period": "year",
+            "basis": "base",
+            "bound": "range",
+            "phase": "current",
+            "geography": ""
+          }
+        ],
+        "selection_status": "selected"
+      },
+      "comp_note": "US Salary Range $180,000 - $230,000 USD",
+      "benefits": [
+        "Equity"
+      ],
+      "quality": {
+        "schema_version": 1,
+        "parser_version": "job-quality-16",
+        "identity_status": "verified",
+        "link_status": "active",
+        "scope_status": "verified",
+        "issues": [],
+        "observed_at": "2026-12-17",
+        "statistics_eligible": true,
+        "scope_track": "Operations Leadership",
+        "scope_reason": "Director/VP duties establish executive operations leadership"
+      },
+      "summary": "Run the ArsenalOS rhythm of business: staff meetings, annual and quarterly planning, Performance to Plan (P2P) reviews, decision logs, and follow-through on every decision.",
+      "metro": "Other",
+      "source_type": "VC portfolio"
+    },
+    {
       "id": "consider-a16z-ats-mn76p0s9y8trsyaeq3p6",
       "title": "Division Operations Lead",
       "org_type": "Anduril Industries",
@@ -9961,6 +9586,69 @@
       },
       "summary": "Own cross-functional service delivery infra: Build reliable service infrastructure across GTM tools (e.g., HubSpot, Omni, internal systems) that enable commercial, marketing, and PDE teams to operate with higher precision and less manual intervention.",
       "metro": "Remote",
+      "source_type": "VC portfolio"
+    },
+    {
+      "id": "consider-a16z-ats-mn78hb2mt5q3aaypab2w",
+      "title": "Senior Strategy & Operations Manager",
+      "org_type": "EarnIn",
+      "category": "Executive Operations",
+      "seniority": "Operations",
+      "comp_low": 153000,
+      "comp_high": 187000,
+      "location": "Mountain View, US",
+      "remote": "Hybrid",
+      "apply_url": "https://job-boards.greenhouse.io/earnin/jobs/8497025",
+      "source": "a16z Portfolio",
+      "source_org_label": "Earnin",
+      "source_reported_date": "2026-12-17",
+      "canonical_job_id": "greenhouse:earnin:8497025",
+      "date_posted": "2026-12-17",
+      "posted_date_kind": "api_first_published",
+      "original_posted_at": "2026-12-17T14:03:01-05:00",
+      "source_updated_at": "2026-12-17T14:03:01-05:00",
+      "work_mode_note": "Hybrid schedule with 2-3 onsite days per week.",
+      "pay": {
+        "low": 153000,
+        "high": 187000,
+        "currency": "USD",
+        "period": "year",
+        "basis": "base",
+        "bound": "range",
+        "phase": "current",
+        "geography": "",
+        "bands": [
+          {
+            "low": 153000,
+            "high": 187000,
+            "currency": "USD",
+            "period": "year",
+            "basis": "base",
+            "bound": "range",
+            "phase": "current",
+            "geography": ""
+          }
+        ],
+        "selection_status": "selected"
+      },
+      "comp_note": "The US base salary range for this full-time position is $153,000-$187,000 + equity + benefits.",
+      "benefits": [
+        "Equity"
+      ],
+      "quality": {
+        "schema_version": 1,
+        "parser_version": "job-quality-16",
+        "identity_status": "verified",
+        "link_status": "active",
+        "scope_status": "verified",
+        "issues": [],
+        "observed_at": "2026-12-17",
+        "statistics_eligible": true,
+        "scope_track": "Executive Operations",
+        "scope_reason": "existing title classification and role duties agree"
+      },
+      "summary": "You will help drive the next stage of our growth by partnering with cross-functional leaders to shape the business unit's direction, solve complex problems, and bring structure to business-critical initiatives.",
+      "metro": "SF Bay Area",
       "source_type": "VC portfolio"
     },
     {
@@ -12080,68 +11768,6 @@
       "source_type": "VC portfolio"
     },
     {
-      "id": "consider-lightspeed-17132da0-6f28-4fc8-b4fb-",
-      "title": "Executive Assistant - President & CFO",
-      "org_type": "Doctronic",
-      "category": "Executive Assistant",
-      "seniority": "Executive Assistant",
-      "comp_low": 140000,
-      "comp_high": 155000,
-      "location": "New York",
-      "remote": "Onsite",
-      "apply_url": "https://jobs.ashbyhq.com/doctronic/17132da0-6f28-4fc8-b4fb-01896edf44f1?utm_source=jobs.lsvp.com",
-      "source": "Lightspeed Portfolio",
-      "source_org_label": "Doctronic",
-      "source_reported_date": "2026-11-25",
-      "canonical_job_id": "ashby:doctronic:17132da0-6f28-4fc8-b4fb-01896edf44f1",
-      "date_posted": "2026-11-25",
-      "posted_date_kind": "api_last_published",
-      "last_published_at": "2026-11-25T01:59:43.232+00:00",
-      "pay": {
-        "low": 140000,
-        "high": 155000,
-        "currency": "USD",
-        "period": "year",
-        "basis": "base",
-        "bound": "range",
-        "phase": "current",
-        "geography": "",
-        "bands": [
-          {
-            "low": 140000,
-            "high": 155000,
-            "currency": "USD",
-            "period": "year",
-            "basis": "base",
-            "bound": "range",
-            "phase": "current",
-            "geography": ""
-          }
-        ],
-        "selection_status": "selected"
-      },
-      "comp_note": "Salary {\"compensationType\": \"Salary\", \"interval\": \"1 YEAR\", \"currencyCode\": \"USD\", \"minValue\": 140000, \"maxValue\": 155000}",
-      "benefits": [
-        "Parental leave"
-      ],
-      "quality": {
-        "schema_version": 1,
-        "parser_version": "job-quality-16",
-        "identity_status": "verified",
-        "link_status": "active",
-        "scope_status": "verified",
-        "issues": [],
-        "observed_at": "2026-12-17",
-        "statistics_eligible": true,
-        "structured_work_mode": "Onsite",
-        "scope_track": "Executive Assistant",
-        "scope_reason": "executive-support duties establish the role track"
-      },
-      "summary": "You'll support our President and our CFO, owning their calendars, travel and follow-through, and coordinating across the many people they work with.",
-      "metro": "NYC",
-      "source_type": "VC portfolio"
-    },
-    {
       "id": "consider-lightspeed-a683b9e1-1376-41c5-b056-",
       "title": "Executive Assistant - CBO & Partnerships Team",
       "org_type": "Doctronic",
@@ -12200,6 +11826,68 @@
         "scope_reason": "executive-support duties establish the role track"
       },
       "summary": "You'll support our CBO and the Partnerships Team, owning their calendars, travel and follow-through, and coordinating across the many people they work with.",
+      "metro": "NYC",
+      "source_type": "VC portfolio"
+    },
+    {
+      "id": "consider-lightspeed-17132da0-6f28-4fc8-b4fb-",
+      "title": "Executive Assistant - President & CFO",
+      "org_type": "Doctronic",
+      "category": "Executive Assistant",
+      "seniority": "Executive Assistant",
+      "comp_low": 140000,
+      "comp_high": 155000,
+      "location": "New York",
+      "remote": "Onsite",
+      "apply_url": "https://jobs.ashbyhq.com/doctronic/17132da0-6f28-4fc8-b4fb-01896edf44f1?utm_source=jobs.lsvp.com",
+      "source": "Lightspeed Portfolio",
+      "source_org_label": "Doctronic",
+      "source_reported_date": "2026-11-25",
+      "canonical_job_id": "ashby:doctronic:17132da0-6f28-4fc8-b4fb-01896edf44f1",
+      "date_posted": "2026-11-25",
+      "posted_date_kind": "api_last_published",
+      "last_published_at": "2026-11-25T01:59:43.232+00:00",
+      "pay": {
+        "low": 140000,
+        "high": 155000,
+        "currency": "USD",
+        "period": "year",
+        "basis": "base",
+        "bound": "range",
+        "phase": "current",
+        "geography": "",
+        "bands": [
+          {
+            "low": 140000,
+            "high": 155000,
+            "currency": "USD",
+            "period": "year",
+            "basis": "base",
+            "bound": "range",
+            "phase": "current",
+            "geography": ""
+          }
+        ],
+        "selection_status": "selected"
+      },
+      "comp_note": "Salary {\"compensationType\": \"Salary\", \"interval\": \"1 YEAR\", \"currencyCode\": \"USD\", \"minValue\": 140000, \"maxValue\": 155000}",
+      "benefits": [
+        "Parental leave"
+      ],
+      "quality": {
+        "schema_version": 1,
+        "parser_version": "job-quality-16",
+        "identity_status": "verified",
+        "link_status": "active",
+        "scope_status": "verified",
+        "issues": [],
+        "observed_at": "2026-12-17",
+        "statistics_eligible": true,
+        "structured_work_mode": "Onsite",
+        "scope_track": "Executive Assistant",
+        "scope_reason": "executive-support duties establish the role track"
+      },
+      "summary": "You'll support our President and our CFO, owning their calendars, travel and follow-through, and coordinating across the many people they work with.",
       "metro": "NYC",
       "source_type": "VC portfolio"
     },
@@ -13682,6 +13370,66 @@
       },
       "summary": "We’re looking for business operations managers to join the team.",
       "metro": "NYC",
+      "source_type": "VC portfolio"
+    },
+    {
+      "id": "getro-222-103282711",
+      "title": "Event Strategy & Operations Manager",
+      "org_type": "Stripe",
+      "category": "Executive Operations",
+      "seniority": "Operations",
+      "comp_low": 145200,
+      "comp_high": 217800,
+      "location": "Chicago, US; New York, US; Seattle, US; South San Francisco HQ, US",
+      "remote": "Remote",
+      "apply_url": "https://stripe.com/careers/listing/event-strategy-operations-manager/7584016",
+      "source": "General Catalyst Portfolio",
+      "source_indexed_at": 1797512851,
+      "source_org_label": "Stripe",
+      "source_reported_date": "2026-12-17",
+      "canonical_job_id": "url:https://stripe.com/careers/listing/event-strategy-operations-manager/7584016",
+      "date_posted": "2026-03-04",
+      "posted_date_kind": "source_reported_posting",
+      "pay": {
+        "low": 145200,
+        "high": 217800,
+        "currency": "USD",
+        "period": "year",
+        "basis": "base",
+        "bound": "range",
+        "phase": "current",
+        "geography": "",
+        "bands": [
+          {
+            "low": 145200,
+            "high": 217800,
+            "currency": "USD",
+            "period": "year",
+            "basis": "base",
+            "bound": "range",
+            "phase": "current",
+            "geography": ""
+          }
+        ],
+        "selection_status": "selected"
+      },
+      "comp_note": "{\"@type\": \"MonetaryAmount\", \"currency\": \"USD\", \"value\": {\"@type\": \"QuantitativeValue\", \"minValue\": 145200, \"maxValue\": 217800, \"unitText\": \"YEAR\"}}",
+      "benefits": [],
+      "quality": {
+        "schema_version": 1,
+        "parser_version": "job-quality-16",
+        "identity_status": "verified",
+        "link_status": "active",
+        "scope_status": "verified",
+        "issues": [],
+        "observed_at": "2026-12-17",
+        "statistics_eligible": true,
+        "structured_work_mode": "Remote",
+        "scope_track": "Executive Operations",
+        "scope_reason": "existing title classification and role duties agree"
+      },
+      "summary": "As the Event Strategy & Operations Manager, you’ll own the systems, processes, and workflows that help Stripe’s global marketing teams plan and run events faster and more effectively.",
+      "metro": "Other",
       "source_type": "VC portfolio"
     },
     {

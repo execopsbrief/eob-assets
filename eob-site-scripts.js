@@ -2079,7 +2079,37 @@
     [/difference/i, 'what the paid edition adds'], [/howitworks|how-it-works/i, 'how it works']
   ];
   function looksLikeFilename(s){ return !s || /\.(png|jpe?g|webp)$/i.test(s) || /^[a-z0-9]+(-[a-z0-9]+){2,}$/i.test(s); }
+  function interviewSample() {
+    var example = document.createElement('details');
+    example.id = 'eob-answer-example';
+    example.style.cssText = 'margin:6px 0 8px;border-left:3px solid #7a2129;padding:4px 0 4px 14px;line-height:1.5;font-size:1rem';
+    var cue = document.createElement('summary');
+    cue.style.cssText = 'cursor:pointer;font-weight:600;padding:8px 0';
+    cue.textContent = 'Read a worked interview answer';
+    example.appendChild(cue);
+    [
+      'How did you get two teams to agree? Here is a fictional example. Practice with a decision you made.',
+      '“Product wanted to ship on Friday. Marketing needed another week to brief customers. I asked each lead what would go wrong if we waited. Product had promised a pilot to two customers. I proposed turning on the feature for those two accounts on Friday and announcing it the following week. Both leads agreed. The pilot went ahead on time.”',
+      'What earns credit? The candidate names the commitment, explains the tradeoff and describes their own decision.',
+      'A follow-up to practice: Who could have blocked that plan, and what did you learn from them?'
+    ].forEach(function(text){
+      var p = document.createElement('p');
+      p.textContent = text;
+      p.style.margin = '9px 0';
+      example.appendChild(p);
+    });
+    return example;
+  }
   function productPolish(){
+    if (location.pathname.replace(/\/$/, '') === '/shop/p/interview-prep-kit' && !byId('eob-answer-example')) {
+      var meta = document.querySelector('.product-detail .product-meta');
+      var buy = meta && meta.querySelector('.product-add-to-cart');
+      var descTop = meta && meta.querySelector('.product-description.hidden-down-md');
+      if (meta && buy && descTop && buy.parentElement === meta && descTop.parentElement === meta) {
+        meta.insertBefore(interviewSample(), descTop);
+        meta.insertBefore(buy, descTop);
+      }
+    }
     if (!document.body.classList.contains('collection-type-products')) return;
     if (location.pathname.replace(/\/$/, '') === '/shop/p/exec-ops-os') {
       var details = document.querySelector('.product-detail .product-meta');
@@ -2455,6 +2485,7 @@
         kit.textContent = 'Practice with two worked stories and four work-sample formats in the $29 Interview Prep Kit.';
         line.appendChild(kit);
         paragraph.insertAdjacentElement('afterend', line);
+        if (!byId('eob-answer-example')) line.insertAdjacentElement('beforebegin', interviewSample());
       }
     }
     try { faqPolish(host); } catch(e){}
@@ -2464,7 +2495,7 @@
   else run();
 })();
 
-/* EOB confirmed commerce measurement; checkout disabled until verified. */
+/* EOB commerce measurement. Checkout indicates a cart handoff, never a sale. */
 (function (root, factory) {
   "use strict";
 
@@ -2479,7 +2510,7 @@
 
     if (root.__EOB_COMMERCE_AUTOSTART__ !== false) {
       var start = function () {
-        api.init({ window: root, document: root.document });
+        api.init({ window: root, document: root.document, checkoutVerified: /^\/cart\/?$/.test(root.location.pathname) });
       };
 
       if (root.document.readyState === "loading") {
@@ -2703,7 +2734,43 @@
     return null;
   }
 
+  // Native Squarespace digital rows show a total with a $ sign and no currency code.
+  // Restrict fallback to verified single-unit EOB downloads in the USD storefront.
+  var downloadIds = {
+    "executive-memo-pack": "6a84ccaf00c198483eb723dd",
+    "board-meeting-prep-kit": "6a84c70d00c198483eb71d24",
+    "exec-ops-os": "6a554befd0719241db24ff7a",
+    "job-search-hq": "6a554f84d0719241db2503c1",
+    "operator-toolkit": "6a4eae2deef12721681340b5",
+    "salary-leveling-playbook": "6a4eb16eda7f85025817938b",
+    "interview-prep-kit": "6a4eb0f5140391182d42337f",
+    "template-library": "6a4eb001140391182d42327e"
+  };
+  function readDownload(title) {
+    var row = title.closest && title.closest('.cart-row[data-testid="cart-table-row"]');
+    if (!row) return null;
+    var path = (title.getAttribute("href") || "").match(/^\/shop\/p\/([a-z0-9-]+)\/?$/);
+    if (!path || !Object.prototype.hasOwnProperty.call(downloadIds, path[1])) return null;
+    var doc = title.ownerDocument, win = doc && doc.defaultView;
+    var context = win && win.Static && win.Static.SQUARESPACE_CONTEXT;
+    var settings = context && context.websiteSettings && context.websiteSettings.storeSettings;
+    if (!settings || settings.selectedCurrency !== 'USD') return null;
+    var config = doc.querySelector('#sqs-cart-root script[type="application/json"]');
+    if (!config) return null;
+    try { if (JSON.parse(config.textContent).storeCurrency !== 'USD') return null; }
+    catch (error) { return null; }
+    var qty = row.querySelector(CART_QUANTITY_INPUT_SELECTOR);
+    var price = row.querySelector('.cart-row-price');
+    if (!qty || !qty.disabled || qty.value !== '1' || !price) return null;
+    var amount = cleanText(price.textContent, 50);
+    var label = cleanText(title.textContent, 200);
+    if (!label || !/^\$\d+\.\d{2}$/.test(amount)) return null;
+    return {currency:'USD', item:{item_id:downloadIds[path[1]], item_name:label, price:Number(amount.slice(1)), quantity:1}};
+  }
+
   function readCartItem(title) {
+    var digital = readDownload(title);
+    if (digital) return digital;
     var row = findCartRow(title);
     if (!row) return null;
 
@@ -2742,6 +2809,8 @@
   function readCart(doc) {
     var titles = doc.querySelectorAll(CART_TITLE_SELECTOR);
     if (!titles.length) return null;
+    var digitalRows = doc.querySelectorAll('.cart-row[data-testid="cart-table-row"]');
+    if (digitalRows.length && digitalRows.length !== titles.length) return null;
 
     var items = [];
     var currency = "";
