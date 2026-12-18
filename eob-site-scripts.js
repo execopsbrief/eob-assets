@@ -2106,8 +2106,9 @@
       var buy = meta && meta.querySelector('.product-add-to-cart');
       var descTop = meta && meta.querySelector('.product-description.hidden-down-md');
       if (meta && buy && descTop && buy.parentElement === meta && descTop.parentElement === meta) {
-        meta.insertBefore(interviewSample(), descTop);
         meta.insertBefore(buy, descTop);
+        // Keep the full 48px purchase control in view on narrow phones.
+        meta.insertBefore(interviewSample(), window.matchMedia('(max-width: 767px)').matches ? descTop : buy);
       }
     }
     if (!document.body.classList.contains('collection-type-products')) return;
