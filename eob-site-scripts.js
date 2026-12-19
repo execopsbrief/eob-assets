@@ -2432,9 +2432,29 @@
 
   function briefLayout(){
     if (!byId('eob-brief') || byId('eob-brief-responsive')) return;
+    var hero = document.querySelector('#eob-brief .hero');
+    var lead = hero && hero.querySelector('.lead');
+    var target = hero && hero.querySelector('.sub-block');
+    if (lead && target && !target.id && !byId('eob-brief-signup') &&
+        target.querySelector('.sub-form input[type=email]')) {
+      target.id = 'eob-brief-signup';
+      target.tabIndex = -1;
+      var jump = document.createElement('a');
+      jump.className = 'eob-brief-jump';
+      jump.href = '#eob-brief-signup';
+      jump.textContent = 'Skip to the signup form';
+      lead.parentElement.insertBefore(jump, lead);
+    }
     var style = document.createElement('style');
     style.id = 'eob-brief-responsive';
     style.textContent =
+      '#eob-brief .eob-brief-jump{display:none}' +
+      '@media(max-width:560px){' +
+        '#eob-brief section.hero{padding-top:20px}#eob-brief .hero .wrap>h1{margin-bottom:16px}#eob-brief .hero .wrap>.lead{margin-bottom:1.5rem}' +
+        '#eob-brief .hero .eob-brief-jump{display:inline-flex;align-items:center;min-height:44px;color:var(--ox);text-decoration:underline;text-underline-offset:.2em;margin-bottom:4px;font-weight:600}' +
+        '#eob-brief .hero .eob-brief-jump:focus-visible,#eob-brief #eob-brief-signup:focus{outline:2px solid currentColor;outline-offset:4px}' +
+        '#eob-brief #eob-brief-signup{scroll-margin-top:108px}' +
+      '}' +
       '@media(max-width:820px){' +
         '#eob-brief .hero-actions{grid-template-columns:minmax(0,1fr)}' +
         '#eob-brief .hero-actions>*{min-width:0;overflow-wrap:anywhere}' +
@@ -2494,6 +2514,36 @@
         line.appendChild(kit);
         paragraph.insertAdjacentElement('afterend', line);
         if (!byId('eob-answer-example')) line.insertAdjacentElement('beforebegin', interviewSample());
+        // A practice-page visit alone does not establish that the reader saw the offer.
+        if (typeof window.IntersectionObserver === 'function') {
+          var offerVisible = false, recorded = false;
+          function recordOffer() {
+            if (recorded || !offerVisible || document.visibilityState !== 'visible' ||
+                typeof window.gtag !== 'function' || !line.isConnected) return;
+            var bounds = line.getBoundingClientRect();
+            var visibleHeight = Math.min(bounds.bottom, window.innerHeight) - Math.max(bounds.top, 0);
+            if (!bounds.height || visibleHeight < bounds.height / 2) return;
+            try {
+              window.gtag('event', 'interview_offer_view', {
+                product_id: 'interview-prep-kit',
+                placement: 'interview_article_end',
+                source_slug: 'chief-of-staff-interview-questions'
+              });
+              recorded = true;
+              offerObserver.disconnect();
+              document.removeEventListener('visibilitychange', recordOffer);
+              window.removeEventListener('load', recordOffer);
+            } catch (ignore) {}
+          }
+          var offerObserver = new window.IntersectionObserver(function(entries) {
+            var entry = entries[entries.length - 1];
+            offerVisible = !!entry && entry.isIntersecting && entry.intersectionRatio >= 0.5;
+            recordOffer();
+          }, {threshold: [0, 0.5]});
+          offerObserver.observe(line);
+          document.addEventListener('visibilitychange', recordOffer);
+          window.addEventListener('load', recordOffer);
+        }
       }
     }
     try { faqPolish(host); } catch(e){}
