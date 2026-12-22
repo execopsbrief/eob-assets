@@ -523,7 +523,26 @@
                  (role.sources || []).join(" "), role.work_mode_note || "",
                  role.summary || "", (role.benefits || []).join(" ")]
         .join(" ").toLowerCase();
-      if (hay.indexOf(f.q) === -1) return false;
+      // Keep existing phrase and partial matches. For combined queries
+      // allow whole words across fields. A remote request uses the board flag.
+      var query = f.q.replace(/401\s*\(k\)/g, "401k").split(/[^a-z0-9\u00c0-\uffff]+/).filter(Boolean);
+      var remoteOnly = query.indexOf("remote") !== -1;
+      if (remoteOnly && role.remote !== "Remote") return false;
+      // A named job plus other keywords must match the title or board category,
+      // not just a mention of a colleague in the description.
+      var track = (role.title + " " + role.category).toLowerCase().split(/[^a-z0-9\u00c0-\uffff]+/);
+      function hasAll(words, field){
+        return words.every(function(word){ return field.indexOf(word) !== -1; });
+      }
+      function unrelated(words){
+        return query.length > words.length && hasAll(words, query) && !hasAll(words, track);
+      }
+      if (unrelated(["chief", "of", "staff"]) || unrelated(["executive", "assistant"])) return false;
+      if (hay.indexOf(f.q) === -1){
+        if (!query.length) return false;
+        var words = hay.replace(/401\s*\(k\)/g, "401k").split(/[^a-z0-9\u00c0-\uffff]+/);
+        if (!query.every(function(word){ return word === "remote" || words.indexOf(word) !== -1; })) return false;
+      }
     }
     return true;
   }

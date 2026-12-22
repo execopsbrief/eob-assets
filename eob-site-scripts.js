@@ -2267,7 +2267,10 @@
       '#eob-shop-picks .sg-sit{font-family:' + serif + ';font-weight:600;font-size:18px;line-height:1.25;color:#1B1712;margin:0 0 8px;display:block}' +
       '#eob-shop-picks .sg-why{font-family:' + sans + ';font-size:14px;line-height:1.5;color:#5A5348;display:block;margin:0 0 12px}' +
       '#eob-shop-picks .sg-go{font-family:' + mono + ';font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7A2129;display:block}' +
-      '#eob-shop-compare{box-sizing:border-box;margin:26px 0 0;padding-bottom:56px}' +
+      '#eob-shop-picks .sg-p a{color:#7A2129;text-decoration:underline;text-underline-offset:3px;font-weight:600}' +
+      '#eob-shop-picks .sg-p a:focus-visible{outline:2px solid #7A2129;outline-offset:3px}' +
+      '#eob-shop-compare:focus-visible{outline:2px solid #7A2129;outline-offset:-3px}' +
+      '#eob-shop-compare{scroll-margin-top:112px;box-sizing:border-box;margin:26px 0 0;padding-bottom:56px}' +
       '#eob-shop-compare .sg-inner{border-top:2px solid #1B1712;padding-top:24px}' +
       '#eob-shop-compare table{width:100%;border-collapse:collapse;font-family:' + sans + ';font-size:14.5px;line-height:1.45}' +
       '#eob-shop-compare th{font-family:' + mono + ';font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:#6B6255;padding:10px 14px 10px 0;border-bottom:1px solid #1B1712;vertical-align:bottom}' +
@@ -2308,8 +2311,8 @@
     }
     var picks = document.createElement('section');
     picks.id = 'eob-shop-picks';
-    picks.innerHTML = '<p class="sg-k">Shop guide</p><p class="sg-h">Which one do I need?</p>' +
-      '<p class="sg-p">Start with what\'s in front of you right now. Two of the products are bundles that include other guides in this shop, so check the comparison below the shelf before you buy more than one.</p>' +
+    picks.innerHTML = '<p class="sg-k">Shop guide</p><h2 class="sg-h">Which one do I need?</h2>' +
+      '<p class="sg-p"><a href="#eob-shop-compare">Compare all eight products</a> by price, format and what each bundle includes. Check for overlap before buying a guide separately.</p>' +
       '<div class="sg-grid">' + cards + '</div>';
     var header = list.querySelector('header');
     if (header && header.parentNode === list) list.insertBefore(picks, header.nextSibling);
@@ -2322,7 +2325,9 @@
     }
     var cmp = document.createElement('section');
     cmp.id = 'eob-shop-compare';
-    cmp.innerHTML = '<div class="sg-inner"><p class="sg-k">Compare</p><p class="sg-h">All eight, side by side</p>' +
+    cmp.tabIndex = -1;
+    cmp.setAttribute('aria-labelledby', 'eob-shop-compare-title');
+    cmp.innerHTML = '<div class="sg-inner"><p class="sg-k">Compare</p><h2 class="sg-h" id="eob-shop-compare-title">All eight, side by side</h2>' +
       '<table><thead><tr><th>Product</th><th>Price</th><th>Best for</th><th>Format</th><th>Overlap</th></tr></thead><tbody>' + rows + '</tbody></table>' +
       '<p class="sg-note">The Exec Ops OS includes The Operator\'s Toolkit (Complete Edition) and The Exec-Ops Template Library as full PDFs, and Job Search HQ includes The Salary and Leveling Playbook and The Exec Ops Interview Prep Kit. If you\'re buying a bundle, you don\'t need the guides inside it separately. The Template Library\'s interview chapter is a short template, not the separate Interview Prep Kit.</p>' +
       '<p class="sg-g">30-day money-back guarantee on every product.</p></div>';
