@@ -1,3 +1,5 @@
+<html lang="en">
+<title>Salary and Compensation Benchmarker | The Exec Ops Brief</title>
 <!--
   The Exec Ops Brief - Salary & Comp Benchmarker
   Self-contained: inline scoped CSS + JS under #eob-salary. Drop into a Squarespace
@@ -503,7 +505,7 @@
       + '<p>Self-reported median base for the selected company stage. This is not an estimated range and no experience or location multiplier has been applied.</p>'
       + cite(cos.stageSource.source,cos.stageSource.sourceUrl,"n=" + cos.stageSource.sample + " overall; stage cell n not published") + '</div>'
       + '<div class="eob-source-grid">'
-      + sourceCard("Overall incumbent cross-check",money(cos.networkCrosscheck.median),"Overall median; published mean " + money(cos.networkCrosscheck.mean) + ".",cite(cos.networkCrosscheck.source,cos.networkCrosscheck.sourceUrl,"public sample size not disclosed"),"Context only")
+      + sourceCard("Overall incumbent cross-check","About " + money(cos.networkCrosscheck.median),"Median base pay. The chart shows a mean of " + money(cos.networkCrosscheck.mean) + ".",cite(cos.networkCrosscheck.source,cos.networkCrosscheck.sourceUrl,cos.networkCrosscheck.sample ? "About " + cos.networkCrosscheck.sample + " people answered the survey." : ""),"Context only")
       + (premiumAvailable(cos.premium) ? sourceCard("Posted-pay snapshot",money(cos.premium.median),"Posted midpoint P25 " + money(cos.premium.p25) + "; P75 " + money(cos.premium.p75) + ".",premiumCite(cos.premium),"Moderate confidence") : premiumUnavailable(cos.premium))
       + sourceCard("CoS versus BizOps","About 15% ±5%","Pave finds a same-level CoS salary premium over BizOps. This is a relationship, not a stage-specific salary band.",cite(data.executiveOperations.paveContext.source,data.executiveOperations.paveContext.sourceUrl,data.executiveOperations.paveContext.coverage),"Employer records")
       + sourceCard("Bonus and equity incidence",pctOf(cos.bonusContext.prevalence) + " / " + pctOf(cos.equityContext.prevalence),"In a small, seniority-weighted CoS survey based mainly outside the US, " + pctOf(cos.bonusContext.prevalence) + " received a bonus and " + pctOf(cos.equityContext.prevalence) + " held equity. Incidence is not an amount, and neither is guaranteed in any single offer.",cite(cos.bonusContext.source,cos.bonusContext.sourceUrl,"n=" + cos.bonusContext.sample),"Context only")
@@ -806,3 +808,4 @@
   }
 })();
 </script>
+</html>

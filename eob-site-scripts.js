@@ -70,8 +70,8 @@
   /* Keyword-routed active callouts. First matching live destination wins. */
   var CALLOUTS = [
     { match:['chief-of-staff-certifications-compared','land-first-chief-of-staff-role-without-the-title','ea-to-chief-of-staff-path','certification','credential'],
-      title:'If you want a structured way into the role, Nova is the course we point people to',
-      body:'Most people learn the craft on the job, but a focused certification shortens the ramp and gives you language for interviews. Nova is the most established option, and Brief readers get $100 off.',
+      title:'If you want a structured way into the role, Nova is one option to compare',
+      label:'Affiliate link', body:'Many people learn the craft on the job, and a certification is optional. Nova is where Adrienne, who runs The Brief, trained. Compare it with other programs before you enroll. Brief readers get $100 off, and The Brief may earn a commission at no extra cost to you.',
       cta:'See the Nova Chief of Staff course',
       href:'https://novachiefofstaff.mykajabi.com/a/2147831554/z9P6cao2' },
     /* Free template callouts. */
@@ -1133,7 +1133,7 @@
     var b = CFG.brand;
     var box = el('aside','margin:2.25rem 0;padding:1.25rem 1.4rem;background:#fff;border:1px solid '+b.rule+';border-top:3px solid '+b.oxblood+';');
     box.id = 'eob-callout';
-    box.appendChild(el('div','font:600 .66rem/1 "Public Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:'+b.oxblood+';margin-bottom:.5rem;','Recommended'));
+    box.appendChild(el('div','font:600 .66rem/1 "Public Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:'+b.oxblood+';margin-bottom:.5rem;',hit.label || 'Recommended'));
     if (hit.title) box.appendChild(el('div','font:600 1.1rem/1.3 "Spectral",Georgia,serif;color:'+b.ink+';margin-bottom:.4rem;', hit.title));
     if (hit.body)  box.appendChild(el('div','font:400 .95rem/1.5 "Public Sans",system-ui,sans-serif;color:'+b.slate+';margin-bottom:.8rem;', hit.body));
     if (hit.cta && hit.href){
